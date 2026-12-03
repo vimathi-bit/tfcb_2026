@@ -42,3 +42,6 @@ Thumbs.db
 #########
 _ignore/
 *.key
+*.vcf.gz
+*.vcf.gz.tbi
+*.seg
